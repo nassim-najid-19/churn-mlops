@@ -31,6 +31,11 @@ pipeline {
                 sh '. .venv/bin/activate && python -m src.quality_gate'
             }
         }
+        stage('Bonjour') {
+            steps {
+                sh '. .venv/bin/activate && python -m src.bonjour'
+            }
+        }
     }
 
     post {
